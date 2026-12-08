@@ -238,7 +238,7 @@ always_comb begin
 end
 
 
-// Port Raiseing/Falling Edge Detect Enable Register
+// Port Rising/Falling Edge Detect Enable Register
 //--------------------------------------------
 
 // Register descriptor
